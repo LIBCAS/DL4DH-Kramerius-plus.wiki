@@ -1,5 +1,3 @@
-# Changelog
-
 ## v1.4.0
 - úlohy obohacovania rozdelené na menšie, samostatné podúlohy
 - implementované API pre prácu s jednotlivými podúlohami
