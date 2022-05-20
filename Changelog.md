@@ -18,6 +18,7 @@
 - UI: zobrazování verze
 - UI: implementovaná možnosť nastavenia konfigurácie pre jednotlivé úlohy pri plánovaní
 - UI: úprava zobrazovaných dát v záložke Export
+- UI: pridaný odkaz z verzie na changelog
 - opravené zobrazovanie `teiBodyFileId` v JSON exporte
 
 
