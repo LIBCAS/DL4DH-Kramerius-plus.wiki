@@ -35,6 +35,7 @@
 - unificated enrichment job inputs to all include `override` param
 - removed synchronous validation in ENRICHMENT_KRAMERIUS job
 - removed `teiBodyFileId` field from Json exports
+- implemented API endpoint to get detail of page
 - UI: implemented creating JobPlans
 - UI: improved on-demand fetching of jobs in publication detail when changing job tabs
 - UI: fixed model not showing in list of publications
