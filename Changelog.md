@@ -6,7 +6,7 @@
 - Export job split into separate jobs for every export type
 - reimplementation of export jobs for batching exports
 - implemented new export jobs EXPORT_ALTO and EXPORT_TEXT
-- Changed ExportApi endpoints to correspond with new export jobs
+- changed ExportApi endpoints to correspond with new export jobs
 - fixed Filters not used for filtering in exporting jobs
 - fixed Sorting not used for sorting in exporting jobs
 - joined CSV and TSV exports in one, with option to define delimiter
