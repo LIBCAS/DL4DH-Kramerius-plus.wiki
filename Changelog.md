@@ -1,4 +1,4 @@
-#### v1.6.0
+## v1.6.0
 - extracted business logic into a new, separate `service` module
 - implemented option to define a jobName in JobPlan and JobEvent
 - improved architecture of module for creating Steps
