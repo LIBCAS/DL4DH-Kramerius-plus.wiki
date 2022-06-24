@@ -1,4 +1,4 @@
-## v1.6.0
+## v0.6.0
 - extracted business logic into a new, separate `service` module
 - implemented option to define a jobName in JobPlan and JobEvent
 - improved architecture of module for creating Steps
@@ -20,7 +20,7 @@
 - UI: implemented Publishind/Unpublishing of publications
 - UI: joined CSV/TSV exporting option with delimiter
 
-## v1.5.0
+## v0.5.0
 - added documentation to REST APIs
 - implemented JobPlan for creating plans, which allow to run multiple jobs in sequence
 - changed EnrichmentApi - implemented JobConfig, separated Set<String> publicationId input from job config
@@ -44,7 +44,7 @@
 - UI: changed how data is displayed in Export tab
 - UI: added link from version number to WIKI Changelog
 
-## v1.4.0
+## v0.4.0
 - enrichment jobs divided into smaller, independent jobs
 - implemented API for working with the new smaller jobs
 - fixed incorrect naming of ActiveMQ queues
@@ -55,20 +55,20 @@
 - UI: added link from publication detail to job detail
 - UI: added link from job detail to publication
 
-## v1.3.0
+## v0.3.0
 - connected to Kramerius Register to expose information about the connected Kramerius
 - fixed /api/info/kramerius API
 - added /api/info/version API with information about current version and build time
 - added validation of user input to EnrichmentApi
 
-## v1.2.0
+## v0.2.0
 - implementation of abstract layer over Spring Batch jobs
 - implementation of DTO layer
 - implementation of mappings between Entities and DTOs
 - implementation of a generic business layer for working with jobs
 - changed API to use DTO layer
 
-## v1.1.0
+## v0.1.0
 - implementation of more advanced scheduling mechaninsm (ActiveMQ + Spring Batch)
 - added versioning
 - integration of spring-batch
