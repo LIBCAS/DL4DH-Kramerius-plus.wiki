@@ -1,3 +1,23 @@
+## v0.7.0
+- changed paradata class hierarchy
+- implemented listener for saving paradata to publication after steps
+- removed paradata objects from Page class
+- creating EnrichmentPlans (with same configuration) instead of just jobEvents for child publications
+- fixed error when too many messages in queue
+- fixed ordering of messages in queue
+- fixed multithreaded message processing
+- fixed 404 when fetching alto
+- added option to define missingAltoStrategy in ENRICHMENT_EXTERNAL job
+- added option to configure default URL in case www.registr.digitalniknihovna.cz is down
+- implemented basic JobEvent and Publication filtering
+- implemented EnrichmentRequest entity
+- UI: improved responsiveness of pages
+- UI: improved enrichment detail page
+- UI: added option to configure missingAltoStrategy
+- UI: implemented basic JobEvent and Publication filtering options
+- UI: separated JobEvent detail page from list page
+- UI: translated enum values of KrameriusJob
+
 ## v0.6.0
 - extracted business logic into a new, separate `service` module
 - implemented option to define a jobName in JobPlan and JobEvent
