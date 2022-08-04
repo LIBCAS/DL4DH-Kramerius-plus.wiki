@@ -4,7 +4,7 @@
 - added `lastExecutionExitCode` and `lastExecutionExitDescription` to JobEvent
 - fixed integration to https://api.registr.digitalniknihovna.cz/ for getting metadata about Kramerius
 - allowed to parse `donator` field as both `String` and `Collection<String>`
-` added `runErrorMessage` and `runErrorStackTrace` to `JobEvent` for storing exceptions, which can occur before a `JobExecution` is created (which could leave `JobEvent` in `CREATED` state even though it's not in the ActiveMQ queue anymore)
+- added `runErrorMessage` and `runErrorStackTrace` to `JobEvent` for storing exceptions, which can occur before a `JobExecution` is created (which could leave `JobEvent` in `CREATED` state even though it's not in the ActiveMQ queue anymore)
 - replaced custom mongo repository implementations with Spring Data repositories
 - reimplemented generic `Params` for mongo querying
 - implemented `ENRICHMENT_PUBLICATION_MODS` step in `ENRICHMENT_EXTERNAL` job for extracting and storing MODS metadata
