@@ -1,3 +1,18 @@
+## v0.8.0
+- added validation for PDF publications to `ENRICHMENT_KRAMERIUS` job
+- added custom `ExitCode`s in case of any expected exception to `JobExecution` and `StepExecution`
+- added `lastExecutionExitCode` and `lastExecutionExitDescription` to JobEvent
+- fixed integration to https://api.registr.digitalniknihovna.cz/ for getting metadata about Kramerius
+- allowed to parse `donator` field as both `String` and `Collection<String>`
+` added `runErrorMessage` and `runErrorStackTrace` to `JobEvent` for storing exceptions, which can occur before a `JobExecution` is created (which could leave `JobEvent` in `CREATED` state even though it's not in the ActiveMQ queue anymore)
+- replaced custom mongo repository implementations with Spring Data repositories
+- reimplemented generic `Params` for mongo querying
+- implemented `ENRICHMENT_PUBLICATION_MODS` step in `ENRICHMENT_EXTERNAL` job for extracting and storing MODS metadata
+- new implementation of `JobLauncher`, so all the validation and possible errors happen before the JobEvent or JobExecution is actually created and enqueued to ActiveMQ
+- added automatic OpenAPI swagger version based on Kramerius+ version
+- UI: Added alert to `JobEvent` detail in case of an existing `runErrorMessage`
+- UI: Added error message to toast on failed validation
+
 ## v0.7.0
 - changed paradata class hierarchy
 - implemented listener for saving paradata to publication after steps
