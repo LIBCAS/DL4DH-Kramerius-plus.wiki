@@ -1,3 +1,22 @@
+## v0.9.0
+- secured REST APIs with Keycloak integration
+- fixed exports of non-enriched publications
+- fixed bug with too long `JobParameters`
+- added `dependentOn` validation for jobs
+- implemented option to stop jobs
+- implemented option to restart jobs
+- fixed empty TEI export
+- fixed `created` field value not being generated on enrichment
+- separated TEI params in `TeiJobConfig` from `Params` to `teiExportParams` field
+- implemented system authorization for Feeder
+- fixed default `JobEvent` status after creation from `STARTING` to `CREATED`
+- UI: fixed random CSS breaking
+- UI: upgraded to react-router v6, fixed routing bugs
+- UI: added option to Stop and Restart jobs
+- FE: implemented login/logout with keycloak
+- FE: exports download without opening new window, added authorization header
+- FE: added link to Kramerius publication from publication detail page
+
 ## v0.8.0
 - added validation for PDF publications to `ENRICHMENT_KRAMERIUS` job
 - added custom `ExitCode`s in case of any expected exception to `JobExecution` and `StepExecution`
