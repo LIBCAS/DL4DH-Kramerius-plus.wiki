@@ -1,3 +1,21 @@
+## v0.10.0
+- Implemented bulk exports and export requests
+- Fixed creation of enrichment requests
+- Added `owner` fields on requests
+- Removed API for creating a single JobEvent
+- Fixed formatting bug in CSV exports when `"` is a token
+- Fixed next jobEvent in JonPlan is ran before previous JobEvent is finished
+- Fixed exports without publications
+- Renamed JobConfig classes to JobDesign so they don't clash with JobConfigDtos
+- Added API for EnrichmentRequest, ExportRequest
+- Nested publications are now enriched withing one jobEvent
+- Support for exporting nested publications
+- FE: Compact navbar
+- FE: List/Detail page for EnrichmentRequests
+- FE: List/Detail page for ExportRequests
+- FE: Added option to select multiple publications for BulkExport
+- FE: Added `format` column to list of ExportRequests
+
 ## v0.9.0
 - secured REST APIs with Keycloak integration
 - fixed exports of non-enriched publications
