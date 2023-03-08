@@ -1,3 +1,51 @@
+## v1.0.2
+- Handled possible launch errors
+- Do not allow multiple jobs of same type and same publication to run at the same time
+- FE: Showed launch error in job detail page
+- FE: Fixed problems with page refreshing
+- FE: Removed list of `publicationIds` in export modal window, added number of exported publications
+- FE: Upgraded library `mui-data-grid` to v6
+- FE: Enabled configurable page size
+- FE: Disabled sorting in grid
+- Fixed override param not working
+- FE: Fixed different page paddings
+
+## v1.0.1
+- FE: Added dedication to Info
+- FE: Fixed protected pages still shown after logout
+- FE: Flattened navbar, removed Home
+- FE: Added more data to publication detail page
+- FE: Removed jobs from publication detail page
+- BE: Fixed `modsMetadata` not being saved
+- FE: Added table toolbar
+- FE: Added modal window for `ModsMetadata`
+- FE: Added modal window for `Paradata`
+- Implemented bulk publish/unpublish
+- BE: Removed unused API for `/jobs/list`
+- Fixed error when opening export detail
+- Changed ModsMetadata fields from simple types to collections
+- Changed input data format sent into TEI Converter
+- FE: Added format column in Export requests
+
+## v1.0.0
+- changed APIs
+- reworked EnrichmentRequests
+- reworked ExportRequests
+- FE: unified Grids with custom Grid component
+- added Grid action buttons
+- fixed Buttons to use Link component
+- fixed filtering in ExportRequest
+- added option to set name of ExportRequest
+- added request name to every nested job parameters
+- fixed bug when creating request without name
+- fixed TeiExport bugs
+
+## v0.11.0
+- Added more sophisticated error handling
+- Fixed NDK enrichment
+- FE: fixed incorrect paging information
+- FE: Added error message to job event even when no steps exists
+
 ## v0.10.0
 - Implemented bulk exports and export requests
 - Fixed creation of enrichment requests
