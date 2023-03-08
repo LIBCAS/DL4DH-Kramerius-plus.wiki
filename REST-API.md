@@ -97,32 +97,22 @@ Koncové body jsou seskupeny podle toho, s jakými objekty pracují.
 - `/api/enrichment/{id}`
 - `/api/enrichment/list`
 
-### Práce s úlohami
-
-- `/api/jobs/{id}/stop`
-- `/api/jobs/{id}/restart`
-- `/api/jobs/{id}`
-- `/api/jobs/list/exporting`
-- `/api/jobs/list/enriching`
-
 ### Práce s dokumenty (publikacemi)
 
 - `/api/publications/{id}`
 - `/api/publications/{id}/pages`
-- `/api/publications/{id}/pages/{pageId}`
+- `/api/publications/pages/{pageId}`
 - `/api/publications/{id}/children`
 - `/api/publications/{id}/unpublish`
 - `/api/publications/{id}/publish`
+- `/api/publications/publish`
+- `/api/publications/unpublish`
 - `/api/publications/list`
 - `/api/publications/list/published`
 
 ### Práce s exporty
 
-- `/api/exports/text`
-- `/api/exports/tei`
-- `/api/exports/json`
-- `/api/exports/csv`
-- `/api/exports/alto`
+- `/api/exports/export`
 - `/api/exports/{id}`
 - `/api/exports/list`
 
