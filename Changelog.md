@@ -1,3 +1,16 @@
+## v1.0.3
+- FE: Added publicationIds to request details
+- Implemented enrichment request cancelling
+- FE: Fixed request state not propagating correctly
+- BE: Fixed warnings for missing equals and hashcodes for Params, TeiParams and Filter classes
+- Optimized ExportRequests fetching from /list API
+- FE: Fixed history when navigating through pages
+- FE: Added paging information to url
+- FE: Added TanstackQuery for optimized data fetching
+- Fixed data overriding on enrichment requests for already enriched publications
+- FE: Fixed publication filters
+- FE: Improved actions in publication grid
+
 ## v1.0.2
 - Handled possible launch errors
 - Do not allow multiple jobs of same type and same publication to run at the same time
